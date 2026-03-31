@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Ação: Circuito de Aniversário Nova Multimarcas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-10 px-6 text-center shadow-lg">
+        <h1 class="text-4xl font-bold mb-2 uppercase tracking-wider">Circuito de Aniversário: Lins & Marília</h1>
+        <p class="text-xl opacity-90">Nova Multimarcas - Ação de Pico de Vendas</p>
+        <div class="mt-4 inline-block bg-white text-blue-800 px-4 py-2 rounded-full font-bold text-sm">
+            OFERTA: TRANSFERÊNCIA + IPVA GRÁTIS
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6">
+        
+        <!-- Intro Section -->
+        <section class="mb-10 bg-white p-6 rounded-xl shadow-md border-l-8 border-blue-600">
+            <h2 class="text-2xl font-bold mb-4 text-blue-900">Objetivo da Ação</h2>
+            <p class="leading-relaxed">
+                Celebrar o aniversário das cidades de <strong>Lins</strong> e <strong>Marília</strong> através de uma campanha de vendas agressiva, aproveitando o sentimento de orgulho local e oferecendo benefícios reais (Transferência e IPVA) para acelerar o fechamento de negócios no setor de seminovos.
+            </p>
+        </section>
+
+        <!-- Navigation Tabs -->
+        <div class="flex flex-wrap gap-2 mb-6 justify-center">
+            <button onclick="showTab('marketing')" class="tab-btn bg-blue-100 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-bold transition duration-300">MARKETING</button>
+            <button onclick="showTab('comercial')" class="tab-btn bg-blue-100 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-bold transition duration-300">COMERCIAL</button>
+            <button onclick="showTab('operacional')" class="tab-btn bg-blue-100 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-bold transition duration-300">OPERACIONAL</button>
+            <button onclick="showTab('financeiro')" class="tab-btn bg-blue-100 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg font-bold transition duration-300">ADM / FINANCEIRO</button>
+        </div>
+
+        <!-- MARKETING CONTENT -->
+        <div id="marketing" class="tab-content active space-y-6">
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Antes -->
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-yellow-500">
+                    <h3 class="font-bold text-lg mb-4 flex items-center">🕒 ANTES (Aquecimento)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Teasers:</strong> Postagens "Contagem Regressiva" focadas nas cidades.</li>
+                        <li><strong>Identidade Visual:</strong> Criar artes com as cores/símbolos de Lins e Marília.</li>
+                        <li><strong>Tráfego Pago:</strong> Campanhas geolocalizadas em um raio de 50km de cada cidade.</li>
+                        <li><strong>LP de Captação:</strong> Landing page para "Pré-reserva de Ofertas".</li>
+                    </ul>
+                </div>
+                <!-- Durante -->
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-green-500">
+                    <h3 class="font-bold text-lg mb-4 flex items-center">🚀 DURANTE (Execução)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Live Shop:</strong> Transmissão ao vivo mostrando o estoque e reforçando o IPVA Grátis.</li>
+                        <li><strong>Social Proof:</strong> Fotos e vídeos de cada "carro entregue" em tempo real.</li>
+                        <li><strong>Anúncios de Escassez:</strong> "Últimos 3 carros com IPVA pago".</li>
+                    </ul>
+                </div>
+                <!-- Depois -->
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-blue-500">
+                    <h3 class="font-bold text-lg mb-4 flex items-center">📊 PÓS (Relacionamento)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Vídeo de Resultados:</strong> Agradecimento às cidades pelo recorde de vendas.</li>
+                        <li><strong>Remarketing:</strong> Anúncio para quem clicou mas não comprou: "Ainda temos oportunidades".</li>
+                        <li><strong>Coleta de Depoimentos:</strong> Vídeos dos compradores para futuras ações.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMERCIAL CONTENT -->
+        <div id="comercial" class="tab-content space-y-6">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-yellow-500">
+                    <h3 class="font-bold text-lg mb-4">🕒 ANTES</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Treinamento:</strong> Alinhamento do pitch de vendas focando no valor economizado (IPVA + Transferência).</li>
+                        <li><strong>Reativação de Leads:</strong> Ligar para todos os leads dos últimos 3 meses informando a condição exclusiva.</li>
+                        <li><strong>Script:</strong> Preparar script de WhatsApp focado em urgência.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-green-500">
+                    <h3 class="font-bold text-lg mb-4">🚀 DURANTE</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Atendimento Fast:</strong> Foco em resposta imediata no digital.</li>
+                        <li><strong>Test Drive:</strong> Rota de test drive preparada e otimizada.</li>
+                        <li><strong>Negociação:</strong> Uso da "Transferência Grátis" como o fechador de contrato definitivo.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-blue-500">
+                    <h3 class="font-bold text-lg mb-4">📊 PÓS</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Follow-up:</strong> Contato com quem visitou a loja mas não fechou.</li>
+                        <li><strong>Pedido de Indicação:</strong> Ligar para os novos clientes pedindo indicações de amigos das cidades.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- OPERACIONAL CONTENT -->
+        <div id="operacional" class="tab-content space-y-6">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-yellow-500">
+                    <h3 class="font-bold text-lg mb-4">🕒 ANTES</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Pátio e Showroom:</strong> Organizar os carros por categoria com etiquetas de preço visíveis.</li>
+                        <li><strong>Estética Automotiva:</strong> Todos os carros devem estar higienizados e encerados.</li>
+                        <li><strong>Check-list:</strong> Verificação mecânica básica de todo o estoque.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-green-500">
+                    <h3 class="font-bold text-lg mb-4">🚀 DURANTE</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Logística de Test Drive:</strong> Garantir que os carros estejam com combustível e prontos.</li>
+                        <li><strong>Entrega Rápida:</strong> Preparação expressa para carros vendidos no dia.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-blue-500">
+                    <h3 class="font-bold text-lg mb-4">📊 PÓS</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Reposição de Estoque:</strong> Avaliar os carros que entraram na troca e iniciar preparação.</li>
+                        <li><strong>Inventário:</strong> Balanço de estoque após o pico de vendas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADM/FIN CONTENT -->
+        <div id="financeiro" class="tab-content space-y-6">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-yellow-500">
+                    <h3 class="font-bold text-lg mb-4">🕒 ANTES</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Acordo com Bancos:</strong> Negociar taxas exclusivas para o período com financeiras parceiras.</li>
+                        <li><strong>Fluxo de Caixa:</strong> Reservar verba para o pagamento imediato das transferências e IPVAs.</li>
+                        <li><strong>Contratos:</strong> Deixar modelos de contrato prontos para impressão rápida.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-green-500">
+                    <h3 class="font-bold text-lg mb-4">🚀 DURANTE</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Análise de Crédito:</strong> Mesa de crédito em plantão para aprovação em minutos.</li>
+                        <li><strong>Formalização:</strong> Conferência rigorosa de documentos para evitar atrasos na transferência.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-t-4 border-blue-500">
+                    <h3 class="font-bold text-lg mb-4">📊 PÓS</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Despachante:</strong> Envio imediato dos processos de transferência prometidos.</li>
+                        <li><strong>Relatório de ROI:</strong> Calcular o custo da ação vs. lucro bruto gerado.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Note -->
+        <footer class="mt-12 bg-gray-800 text-white p-8 rounded-2xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div>
+                    <h4 class="text-xl font-bold mb-2">KPIs de Sucesso (Indicadores)</h4>
+                    <ul class="text-gray-400 text-sm">
+                        <li>• Número de Leads gerados por cidade</li>
+                        <li>• Conversão de Test-drive para Venda</li>
+                        <li>• Ticket Médio da ação</li>
+                    </ul>
+                </div>
+                <div class="mt-6 md:mt-0 text-center md:text-right">
+                    <p class="text-2xl font-bold text-blue-400">Nova Multimarcas</p>
+                    <p class="text-sm">Acelerando o seu sonho em Lins e Marília.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        function showTab(tabId) {
+            // Hide all tab content
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            
+            // Show the selected tab content
+            document.getElementById(tabId).classList.add('active');
+
+            // Handle button states
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white');
+                btn.classList.add('bg-blue-100');
+            });
+            event.currentTarget.classList.remove('bg-blue-100');
+            event.currentTarget.classList.add('bg-blue-600', 'text-white');
+        }
+
+        // Initialize first tab
+        window.onload = () => {
+            const firstBtn = document.querySelector('.tab-btn');
+            firstBtn.classList.remove('bg-blue-100');
+            firstBtn.classList.add('bg-blue-600', 'text-white');
+        };
+    </script>
+
+</body>
+</html>
